@@ -1,0 +1,29 @@
+{
+  "name": "tree-path-cli",
+  "version": "1.0.0",
+  "description": "Tiny CLI to print a folder tree (excluding node_modules, .git, .next, dist).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "tree-path": "./index.js",
+    "treepath": "./index.js"
+  },
+  "keywords": [
+    "cli",
+    "tree",
+    "filesystem",
+    "folders"
+  ],
+  "homepage": "https://github.com/datodia/tree-path-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datodia/tree-path-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/datodia/tree-path-cli/issues"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ]
+}
